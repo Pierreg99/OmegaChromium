@@ -2,12 +2,12 @@
 
 ![Omega Nexus](docs/assets/omega-banner.svg)
 
-[Architecture / Architektur](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md) · [Security](docs/SECURITY.md) · [Masterclass DE/EN](docs/MASTERCLASS.md) · [Wave 02 evidence](docs/WAVE-02.md)
+[Architecture / Architektur](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md) · [Security](docs/SECURITY.md) · [Masterclass DE/EN](docs/MASTERCLASS.md) · [Wave 02 evidence](docs/WAVE-02.md) · [Engineering handover](docs/HANDOVER.md)
 
 ## EN — Multiplatform browser laboratory
 Chromium-powered desktop prototype (Qt WebEngine), native Android System WebView prototype, and an explicitly separate iOS/iPadOS research track. Not a Chromium fork or production browser yet.
 
-| Platform | Wave 01 | Evidence |
+| Platform | Source status | Native evidence |
 |---|---|---|
 | Windows / Linux / macOS | Shared desktop source | GUI not run |
 | Android | Native Java WebView source | APK not built |
