@@ -1,0 +1,3 @@
+# Security / Sicherheit
+Prototype only. HTTPS top-level policy, no native JS bridge, explicit permission denial, no desktop popups/downloads, Android cleartext disabled, and default TLS validation. These are source-level controls, not security certification. HTTPS does not imply trust. Subresource policies, redirect/POST edge cases, Android persistence, crash handling, phishing UI, sandbox isolation and URL canonicalization parity need independent tests. Never disable Chromium sandboxing.
+Release gates: locked current dependencies, Chromium patch cadence, CVE review, third-party notices, SBOM, reproducible builds, signed artifacts, engine/device tests and a reviewed security model. No paid API or external service is integrated.
