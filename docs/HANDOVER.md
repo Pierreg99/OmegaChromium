@@ -23,3 +23,6 @@ Native desktop GUI, APK and device runs NOT_RUN; iOS/iPadOS NOT_IMPLEMENTED. Loc
 Release engineer: dependencies and native build evidence. UI engineer: Nexus components and visual checks. Security reviewer: navigation, isolation, CVEs, license gates. Orchestrator: scope and exact-SHA handoff. Max two development tasks; no unapproved costs or private data exports.
 
 The JSON checkpoint is a repository handover, not an executed Codex task or scheduled job. The recipient must independently verify HEAD before acting.
+
+## Concurrent transition observed during push
+PR #2 was merged externally while this handover was being prepared. Main is now `5513920438332afae758f303ca1ff687bfec7392` with the identical Wave 02 code tree `adb9d4d79c1d15e48fc203415e6aafe20fd111f5`. The handover-only commit `3f29cbd8ac4849ba24884e43c5f86da4290a66ac` is on the existing feature branch, outside that merge. Open a new draft PR for the documentation delta; no code replay or reset required. The baseline section above records the earlier observation, not the current PR state. No merge was initiated by Astra in this handover.

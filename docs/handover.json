@@ -41,5 +41,12 @@
     "desktop": "NOT_RUN",
     "android": "NOT_RUN",
     "ios": "NOT_IMPLEMENTED"
+  },
+  "transition": {
+    "main_sha": "5513920438332afae758f303ca1ff687bfec7392",
+    "previous_pr": 2,
+    "previous_pr_state": "merged",
+    "handover_only_commit": "3f29cbd8ac4849ba24884e43c5f86da4290a66ac",
+    "action": "new draft PR for documentation on existing branch"
   }
 }
