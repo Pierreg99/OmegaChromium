@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "project": "Pierreg99/OmegaChromium",
+  "observed_date": "2026-12-16",
+  "base_sha": "eaac7b5c1a0976a00be748a78b7b6e1bd3aa5cd2",
+  "verified_code_sha": "e12a359310e196adc51644fc372d1f44c902f7a0",
+  "branch": "astra/omega-multiplatform-wave-02",
+  "pull_request": 2,
+  "ci": {
+    "run_id": 49812415932,
+    "head_sha": "e12a359310e196adc51644fc372d1f44c902f7a0",
+    "conclusion": "success",
+    "jobs": 3,
+    "ubuntu_tests_passed": 15
+  },
+  "next": {
+    "wave": "03A",
+    "priority": "P0",
+    "goal": "Reviewed dependency lock and native desktop/Android smoke evidence",
+    "allowed_paths": [
+      "omega/",
+      "android/",
+      "tests/",
+      "docs/",
+      "README.md",
+      ".github/workflows/"
+    ],
+    "acceptance": [
+      "15 historical tests pass",
+      "Reviewed version and license inventory",
+      "Actual native smoke evidence or explicit blocker"
+    ]
+  },
+  "constraints": {
+    "max_parallel_development_tasks": 2,
+    "merge": "review_required",
+    "unapproved_costs": false,
+    "private_data_export": false
+  },
+  "native_acceptance": {
+    "desktop": "NOT_RUN",
+    "android": "NOT_RUN",
+    "ios": "NOT_IMPLEMENTED"
+  }
+}
